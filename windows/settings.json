@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx skills find *)",
+      "PowerShell(npx skills find *)"
+    ],
+    "defaultMode": "acceptEdits"
+  },
+  "enabledPlugins": {
+    "easy-dev": true,
+    "easy_dev@easy_dev": true
+  },
+  "extraKnownMarketplaces": {
+    "easy_dev": {
+      "source": {
+        "source": "directory",
+        "path": "C:\\Users\\p4797\\.claude\\plugins\\easy_dev"
+      }
+    }
+  },
+  "skipWebFetchPreflight": true,
+  "autoUpdatesChannel": "latest",
+  "model": "opus"
+}
